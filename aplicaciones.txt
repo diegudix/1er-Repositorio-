@@ -1,0 +1,7 @@
+Proyecto de Inteligencia Artificial 
+
+Aplicaciones:
+
+-	Predicción de Datos
+-	Clasificación de información
+-	Reconocimiento de imágenes 
